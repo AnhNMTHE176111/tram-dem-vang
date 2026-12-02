@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-01T11:41:49.110Z",
+ "fetchedAt": "2026-12-02T09:30:39.287Z",
  "events": [
   {
    "title": "IMF Meetings",
@@ -4961,6 +4961,15 @@
    "actual": ""
   },
   {
+   "title": "GDT Price Index",
+   "country": "NZD",
+   "date": "2026-12-01T09:13:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "0.0%",
+   "actual": ""
+  },
+  {
    "title": "Manufacturing PMI",
    "country": "CAD",
    "date": "2026-12-01T09:30:00-05:00",
@@ -5026,7 +5035,7 @@
   {
    "title": "RCM/TIPP Economic Optimism",
    "country": "USD",
-   "date": "2026-12-01T10:10:00-05:00",
+   "date": "2026-12-01T10:02:00-05:00",
    "impact": "Low",
    "forecast": "49.3",
    "previous": "48.5",
@@ -5039,15 +5048,6 @@
    "impact": "Low",
    "forecast": "15.8M",
    "previous": "15.5M",
-   "actual": ""
-  },
-  {
-   "title": "GDT Price Index",
-   "country": "NZD",
-   "date": "2026-12-01T10:50:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "0.0%",
    "actual": ""
   },
   {
@@ -5181,7 +5181,7 @@
    "country": "USD",
    "date": "2026-12-02T10:30:00-05:00",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "1.0M",
    "previous": "1.1M",
    "actual": ""
   },
@@ -5325,7 +5325,7 @@
    "country": "USD",
    "date": "2026-12-03T08:30:00-05:00",
    "impact": "Low",
-   "forecast": "190K",
+   "forecast": "192K",
    "previous": "189K",
    "actual": ""
   },
@@ -5334,7 +5334,7 @@
    "country": "USD",
    "date": "2026-12-03T09:45:00-05:00",
    "impact": "Low",
-   "forecast": "54.8",
+   "forecast": "54.7",
    "previous": "54.7",
    "actual": ""
   },
@@ -5361,7 +5361,7 @@
    "country": "USD",
    "date": "2026-12-03T10:30:00-05:00",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-21B",
    "previous": "-24B",
    "actual": ""
   },
@@ -5424,7 +5424,7 @@
    "country": "USD",
    "date": "2026-12-04T08:30:00-05:00",
    "impact": "High",
-   "forecast": "94K",
+   "forecast": "92K",
    "previous": "165K",
    "actual": ""
   },
