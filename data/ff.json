@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-02T09:30:39.287Z",
+ "fetchedAt": "2026-12-03T11:59:01.475Z",
  "events": [
   {
    "title": "IMF Meetings",
@@ -5294,15 +5294,6 @@
    "actual": ""
   },
   {
-   "title": "French 10-y Bond Auction",
-   "country": "EUR",
-   "date": "2026-12-03T05:18:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": ""
-  },
-  {
    "title": "Challenger Job Cuts y/y",
    "country": "USD",
    "date": "2026-12-03T05:30:00-05:00",
@@ -5361,7 +5352,7 @@
    "country": "USD",
    "date": "2026-12-03T10:30:00-05:00",
    "impact": "Low",
-   "forecast": "-21B",
+   "forecast": "-22B",
    "previous": "-24B",
    "actual": ""
   },
