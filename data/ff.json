@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-07T09:55:52.953Z",
+ "fetchedAt": "2026-12-07T23:45:26.336Z",
  "events": [
   {
    "title": "IMF Meetings",
@@ -5613,7 +5613,7 @@
    "country": "USD",
    "date": "2026-12-07T15:00:00-05:00",
    "impact": "Low",
-   "forecast": "14.2B",
+   "forecast": "12.6B",
    "previous": "27.8B",
    "actual": ""
   },
@@ -5640,7 +5640,7 @@
    "country": "JPY",
    "date": "2026-12-07T18:30:00-05:00",
    "impact": "Low",
-   "forecast": "-2.3%",
+   "forecast": "-2.1%",
    "previous": "-6.8%",
    "actual": ""
   },
@@ -5658,7 +5658,7 @@
    "country": "JPY",
    "date": "2026-12-07T18:50:00-05:00",
    "impact": "Low",
-   "forecast": "2.31T",
+   "forecast": "2.32T",
    "previous": "1.82T",
    "actual": ""
   },
@@ -5703,7 +5703,7 @@
    "country": "CNY",
    "date": "2026-12-07T22:03:00-05:00",
    "impact": "Low",
-   "forecast": "745B",
+   "forecast": "810B",
    "previous": "713B",
    "actual": ""
   },
@@ -5712,7 +5712,7 @@
    "country": "CNY",
    "date": "2026-12-07T22:04:00-05:00",
    "impact": "Low",
-   "forecast": "118.5B",
+   "forecast": "120.4B",
    "previous": "105.3B",
    "actual": ""
   },
@@ -5757,7 +5757,7 @@
    "country": "JPY",
    "date": "2026-12-08T00:00:00-05:00",
    "impact": "Low",
-   "forecast": "45.8",
+   "forecast": "45.7",
    "previous": "46.1",
    "actual": ""
   },
@@ -5784,7 +5784,7 @@
    "country": "EUR",
    "date": "2026-12-08T02:45:00-05:00",
    "impact": "Low",
-   "forecast": "-6.9B",
+   "forecast": "-6.4B",
    "previous": "-7.3B",
    "actual": ""
   },
@@ -5802,7 +5802,7 @@
    "country": "USD",
    "date": "2026-12-08T06:00:00-05:00",
    "impact": "Low",
-   "forecast": "98.3",
+   "forecast": "98.0",
    "previous": "97.8",
    "actual": ""
   },
@@ -5829,7 +5829,7 @@
    "country": "USD",
    "date": "2026-12-08T08:30:00-05:00",
    "impact": "Low",
-   "forecast": "4.3%",
+   "forecast": "4.5%",
    "previous": "3.6%",
    "actual": ""
   },
@@ -5856,7 +5856,7 @@
    "country": "USD",
    "date": "2026-12-08T08:30:00-05:00",
    "impact": "Low",
-   "forecast": "-119.4B",
+   "forecast": "-119.3B",
    "previous": "-105.0B",
    "actual": ""
   },
@@ -5969,6 +5969,15 @@
    "actual": ""
   },
   {
+   "title": "MPC Member Breeden Speaks",
+   "country": "GBP",
+   "date": "2026-12-09T05:00:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": ""
+  },
+  {
    "title": "BOC Rate Statement",
    "country": "CAD",
    "date": "2026-12-09T09:45:00-05:00",
@@ -5991,7 +6000,7 @@
    "country": "USD",
    "date": "2026-12-09T10:00:00-05:00",
    "impact": "Low",
-   "forecast": "3.67B",
+   "forecast": "3.65B",
    "previous": "3.75M",
    "actual": ""
   },
@@ -6000,7 +6009,7 @@
    "country": "USD",
    "date": "2026-12-09T10:00:00-05:00",
    "impact": "Low",
-   "forecast": "0.9%",
+   "forecast": "0.8%",
    "previous": "0.9%",
    "actual": ""
   },
@@ -6090,7 +6099,7 @@
    "country": "JPY",
    "date": "2026-12-09T18:50:00-05:00",
    "impact": "Low",
-   "forecast": "7.2%",
+   "forecast": "7.1%",
    "previous": "7.1%",
    "actual": ""
   },
@@ -6099,7 +6108,7 @@
    "country": "GBP",
    "date": "2026-12-09T19:01:00-05:00",
    "impact": "Low",
-   "forecast": "-38%",
+   "forecast": "-37%",
    "previous": "-36%",
    "actual": ""
   },
@@ -6207,7 +6216,7 @@
    "country": "USD",
    "date": "2026-12-10T08:30:00-05:00",
    "impact": "Low",
-   "forecast": "193K",
+   "forecast": "192K",
    "previous": "181K",
    "actual": ""
   },
@@ -6234,7 +6243,7 @@
    "country": "USD",
    "date": "2026-12-10T14:00:00-05:00",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-264.7B",
    "previous": "-404.1B",
    "actual": ""
   },
@@ -6248,11 +6257,20 @@
    "actual": ""
   },
   {
+   "title": "Mid-Year Economic and Fiscal Outlook",
+   "country": "AUD",
+   "date": "2026-12-10T19:03:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": ""
+  },
+  {
    "title": "Construction Output m/m",
    "country": "GBP",
    "date": "2026-12-11T02:00:00-05:00",
    "impact": "Low",
-   "forecast": "-0.4%",
+   "forecast": "-0.3%",
    "previous": "0.8%",
    "actual": ""
   },
@@ -6288,7 +6306,7 @@
    "country": "GBP",
    "date": "2026-12-11T02:00:00-05:00",
    "impact": "Low",
-   "forecast": "0.0%",
+   "forecast": "-0.1%",
    "previous": "0.3%",
    "actual": ""
   },
@@ -6297,7 +6315,7 @@
    "country": "GBP",
    "date": "2026-12-11T02:00:00-05:00",
    "impact": "Low",
-   "forecast": "0.1%",
+   "forecast": "0.0%",
    "previous": "0.7%",
    "actual": ""
   },
@@ -6315,7 +6333,7 @@
    "country": "EUR",
    "date": "2026-12-11T04:00:00-05:00",
    "impact": "Low",
-   "forecast": "-0.3%",
+   "forecast": "-0.2%",
    "previous": "1.2%",
    "actual": ""
   },
@@ -6341,15 +6359,6 @@
    "title": "ECOFIN Meetings",
    "country": "EUR",
    "date": "2026-12-11T05:15:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": ""
-  },
-  {
-   "title": "Italian 10-y Bond Auction",
-   "country": "EUR",
-   "date": "2026-12-11T05:33:00-05:00",
    "impact": "Low",
    "forecast": "",
    "previous": "",
