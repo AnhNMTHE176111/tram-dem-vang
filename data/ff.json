@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-07T23:45:26.336Z",
+ "fetchedAt": "2026-12-08T08:39:15.577Z",
  "events": [
   {
    "title": "IMF Meetings",
@@ -5701,7 +5701,7 @@
   {
    "title": "Trade Balance",
    "country": "CNY",
-   "date": "2026-12-07T22:03:00-05:00",
+   "date": "2026-12-07T21:30:00-05:00",
    "impact": "Low",
    "forecast": "810B",
    "previous": "713B",
@@ -5710,7 +5710,7 @@
   {
    "title": "USD-Denominated Trade Balance",
    "country": "CNY",
-   "date": "2026-12-07T22:04:00-05:00",
+   "date": "2026-12-07T21:30:00-05:00",
    "impact": "Low",
    "forecast": "120.4B",
    "previous": "105.3B",
