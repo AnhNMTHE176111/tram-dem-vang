@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-10T08:23:38.294Z",
+ "fetchedAt": "2026-12-11T01:56:41.626Z",
  "events": [
   {
    "title": "IMF Meetings",
@@ -6158,24 +6158,6 @@
    "actual": ""
   },
   {
-   "title": "M2 Money Supply y/y",
-   "country": "CNY",
-   "date": "2026-12-10T04:03:00-05:00",
-   "impact": "Low",
-   "forecast": "7.1%",
-   "previous": "7.1%",
-   "actual": ""
-  },
-  {
-   "title": "New Loans",
-   "country": "CNY",
-   "date": "2026-12-10T04:03:00-05:00",
-   "impact": "Low",
-   "forecast": "220B",
-   "previous": "-100B",
-   "actual": ""
-  },
-  {
    "title": "Eurogroup Meetings",
    "country": "EUR",
    "date": "2026-12-10T05:15:00-05:00",
@@ -6250,7 +6232,7 @@
   {
    "title": "Federal Budget Balance",
    "country": "USD",
-   "date": "2026-12-10T14:00:00-05:00",
+   "date": "2026-12-10T13:58:00-05:00",
    "impact": "Low",
    "forecast": "-264.7B",
    "previous": "-404.1B",
@@ -6268,7 +6250,7 @@
   {
    "title": "Mid-Year Economic and Fiscal Outlook",
    "country": "AUD",
-   "date": "2026-12-10T19:03:00-05:00",
+   "date": "2026-12-10T16:30:00-05:00",
    "impact": "Low",
    "forecast": "",
    "previous": "",
@@ -6344,6 +6326,24 @@
    "impact": "Low",
    "forecast": "-0.2%",
    "previous": "1.2%",
+   "actual": ""
+  },
+  {
+   "title": "M2 Money Supply y/y",
+   "country": "CNY",
+   "date": "2026-12-11T04:03:00-05:00",
+   "impact": "Low",
+   "forecast": "7.1%",
+   "previous": "7.1%",
+   "actual": ""
+  },
+  {
+   "title": "New Loans",
+   "country": "CNY",
+   "date": "2026-12-11T04:03:00-05:00",
+   "impact": "Low",
+   "forecast": "220B",
+   "previous": "-100B",
    "actual": ""
   },
   {
