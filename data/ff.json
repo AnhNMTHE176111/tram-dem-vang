@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-14T23:19:42.018Z",
+ "fetchedAt": "2026-12-15T16:52:59.518Z",
  "events": [
   {
    "title": "IMF Meetings",
@@ -6770,21 +6770,21 @@
    "actual": ""
   },
   {
+   "title": "GDT Price Index",
+   "country": "NZD",
+   "date": "2026-12-15T09:13:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-3.6%",
+   "actual": ""
+  },
+  {
    "title": "FOMC Member Bowman Speaks",
    "country": "USD",
    "date": "2026-12-15T10:00:00-05:00",
    "impact": "Low",
    "forecast": "",
    "previous": "",
-   "actual": ""
-  },
-  {
-   "title": "GDT Price Index",
-   "country": "NZD",
-   "date": "2026-12-15T10:50:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "-3.6%",
    "actual": ""
   },
   {
@@ -7152,7 +7152,7 @@
    "country": "USD",
    "date": "2026-12-16T10:30:00-05:00",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "2.1M",
    "previous": "2.4M",
    "actual": ""
   },
