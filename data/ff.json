@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-15T16:52:59.518Z",
+ "fetchedAt": "2026-12-16T07:58:31.509Z",
  "events": [
   {
    "title": "IMF Meetings",
@@ -6869,15 +6869,6 @@
    "actual": ""
   },
   {
-   "title": "MI Leading Index m/m",
-   "country": "AUD",
-   "date": "2026-12-15T18:30:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "0.0%",
-   "actual": ""
-  },
-  {
    "title": "Core Machinery Orders m/m",
    "country": "JPY",
    "date": "2026-12-15T18:50:00-05:00",
@@ -6893,6 +6884,15 @@
    "impact": "Low",
    "forecast": "-0.78T",
    "previous": "-0.77T",
+   "actual": ""
+  },
+  {
+   "title": "MI Leading Index m/m",
+   "country": "AUD",
+   "date": "2026-12-15T19:02:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "0.0%",
    "actual": ""
   },
   {
@@ -7125,7 +7125,7 @@
    "country": "USD",
    "date": "2026-12-16T09:45:00-05:00",
    "impact": "Low",
-   "forecast": "54.4",
+   "forecast": "54.5",
    "previous": "54.7",
    "actual": ""
   },
@@ -7143,7 +7143,7 @@
    "country": "USD",
    "date": "2026-12-16T10:00:00-05:00",
    "impact": "Low",
-   "forecast": "26",
+   "forecast": "25",
    "previous": "25",
    "actual": ""
   },
@@ -7233,6 +7233,15 @@
    "country": "EUR",
    "date": "2026-12-17T06:15:00-05:00",
    "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": ""
+  },
+  {
+   "title": "BOE Inflation Letter",
+   "country": "GBP",
+   "date": "2026-12-17T07:00:00-05:00",
+   "impact": "Low",
    "forecast": "",
    "previous": "",
    "actual": ""
@@ -7332,7 +7341,7 @@
    "country": "CAD",
    "date": "2026-12-17T08:30:00-05:00",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-0.1%",
    "previous": "-0.2%",
    "actual": ""
   },
@@ -7377,7 +7386,7 @@
    "country": "USD",
    "date": "2026-12-17T10:00:00-05:00",
    "impact": "Low",
-   "forecast": "-0.1%",
+   "forecast": "0.2%",
    "previous": "-4.7%",
    "actual": ""
   },
@@ -7386,7 +7395,7 @@
    "country": "USD",
    "date": "2026-12-17T10:30:00-05:00",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-43B",
    "previous": "-23B",
    "actual": ""
   },
@@ -7539,7 +7548,7 @@
    "country": "USD",
    "date": "2026-12-18T08:30:00-05:00",
    "impact": "Low",
-   "forecast": "-327B",
+   "forecast": "-328B",
    "previous": "-246B",
    "actual": ""
   },
