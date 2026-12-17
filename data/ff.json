@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-17T06:41:45.187Z",
+ "fetchedAt": "2026-12-17T13:50:51.014Z",
  "events": [
   {
    "title": "IMF Meetings",
@@ -7337,15 +7337,6 @@
    "actual": ""
   },
   {
-   "title": "NHPI m/m",
-   "country": "CAD",
-   "date": "2026-12-17T08:30:00-05:00",
-   "impact": "Low",
-   "forecast": "-0.1%",
-   "previous": "-0.2%",
-   "actual": ""
-  },
-  {
    "title": "Philly Fed Manufacturing Index",
    "country": "USD",
    "date": "2026-12-17T08:30:00-05:00",
@@ -7379,6 +7370,15 @@
    "impact": "High",
    "forecast": "",
    "previous": "",
+   "actual": ""
+  },
+  {
+   "title": "NHPI m/m",
+   "country": "CAD",
+   "date": "2026-12-17T09:35:00-05:00",
+   "impact": "Low",
+   "forecast": "-0.1%",
+   "previous": "-0.2%",
    "actual": ""
   },
   {
