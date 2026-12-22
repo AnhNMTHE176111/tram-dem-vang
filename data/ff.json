@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-22T04:22:12.161Z",
+ "fetchedAt": "2026-12-22T11:59:59.480Z",
  "events": [
   {
    "title": "IMF Meetings",
@@ -7706,15 +7706,6 @@
    "actual": ""
   },
   {
-   "title": "Foreign Direct Investment ytd/y",
-   "country": "CNY",
-   "date": "2026-12-22T02:02:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "-2.4%",
-   "actual": ""
-  },
-  {
    "title": "ADP Weekly Employment Change",
    "country": "USD",
    "date": "2026-12-22T08:15:00-05:00",
@@ -7775,6 +7766,15 @@
    "impact": "Low",
    "forecast": "",
    "previous": "",
+   "actual": ""
+  },
+  {
+   "title": "Foreign Direct Investment ytd/y",
+   "country": "CNY",
+   "date": "2026-12-23T02:02:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-2.4%",
    "actual": ""
   },
   {
