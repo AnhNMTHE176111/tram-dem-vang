@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23T05:48:51.710Z",
+ "fetchedAt": "2026-12-23T12:44:44.693Z",
  "events": [
   {
    "title": "IMF Meetings",
@@ -7778,15 +7778,6 @@
    "actual": ""
   },
   {
-   "title": "Foreign Direct Investment ytd/y",
-   "country": "CNY",
-   "date": "2026-12-23T02:02:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "-2.4%",
-   "actual": ""
-  },
-  {
    "title": "UBS Economic Expectations",
    "country": "CHF",
    "date": "2026-12-23T04:00:00-05:00",
@@ -7919,6 +7910,15 @@
    "impact": "High",
    "forecast": "",
    "previous": "",
+   "actual": ""
+  },
+  {
+   "title": "Foreign Direct Investment ytd/y",
+   "country": "CNY",
+   "date": "2026-12-24T02:02:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-2.4%",
    "actual": ""
   },
   {
