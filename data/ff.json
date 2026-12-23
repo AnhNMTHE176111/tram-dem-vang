@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23T12:44:44.693Z",
+ "fetchedAt": "2026-12-23T19:21:12.645Z",
  "events": [
   {
    "title": "IMF Meetings",
@@ -7859,6 +7859,15 @@
    "actual": ""
   },
   {
+   "title": "Unemployment Claims",
+   "country": "USD",
+   "date": "2026-12-23T08:30:00-05:00",
+   "impact": "Low",
+   "forecast": "190K",
+   "previous": "181K",
+   "actual": ""
+  },
+  {
    "title": "New Home Sales",
    "country": "USD",
    "date": "2026-12-23T10:00:00-05:00",
@@ -7928,15 +7937,6 @@
    "impact": "Holiday",
    "forecast": "",
    "previous": "",
-   "actual": ""
-  },
-  {
-   "title": "Unemployment Claims",
-   "country": "USD",
-   "date": "2026-12-24T08:30:00-05:00",
-   "impact": "Low",
-   "forecast": "190K",
-   "previous": "181K",
    "actual": ""
   },
   {
