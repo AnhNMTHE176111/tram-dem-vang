@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-24T03:44:08.094Z",
+ "fetchedAt": "2026-12-24T10:58:13.142Z",
  "events": [
   {
    "title": "IMF Meetings",
@@ -7915,19 +7915,10 @@
   {
    "title": "BOJ Gov Ueda Speaks",
    "country": "JPY",
-   "date": "2026-12-23T23:35:00-05:00",
+   "date": "2026-12-23T22:44:00-05:00",
    "impact": "High",
    "forecast": "",
    "previous": "",
-   "actual": ""
-  },
-  {
-   "title": "Foreign Direct Investment ytd/y",
-   "country": "CNY",
-   "date": "2026-12-24T02:02:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "-2.4%",
    "actual": ""
   },
   {
@@ -8000,6 +7991,15 @@
    "impact": "Holiday",
    "forecast": "",
    "previous": "",
+   "actual": ""
+  },
+  {
+   "title": "Foreign Direct Investment ytd/y",
+   "country": "CNY",
+   "date": "2026-12-25T02:02:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-2.4%",
    "actual": ""
   },
   {
