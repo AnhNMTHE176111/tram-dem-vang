@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-28T05:59:46.637Z",
+ "fetchedAt": "2026-12-28T16:19:03.596Z",
  "events": [
   {
    "title": "IMF Meetings",
@@ -8126,6 +8126,15 @@
    "impact": "Low",
    "forecast": "0.5%",
    "previous": "0.9%",
+   "actual": ""
+  },
+  {
+   "title": "President Trump Speaks",
+   "country": "USD",
+   "date": "2026-12-28T09:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
    "actual": ""
   },
   {
