@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29T22:08:24.436Z",
+ "fetchedAt": "2026-12-30T02:47:05.737Z",
  "events": [
   {
    "title": "IMF Meetings",
@@ -8223,7 +8223,7 @@
    "country": "USD",
    "date": "2026-12-30T10:30:00-05:00",
    "impact": "Low",
-   "forecast": "-0.5M",
+   "forecast": "0.5M",
    "previous": "0.8M",
    "actual": ""
   },
@@ -8286,7 +8286,7 @@
    "country": "USD",
    "date": "2026-12-31T10:30:00-05:00",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-92B",
    "previous": "-101B",
    "actual": ""
   },
