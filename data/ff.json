@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-02T02:43:52.301Z",
+ "fetchedAt": "2027-01-02T09:38:57.471Z",
  "events": [
   {
    "title": "IMF Meetings",
@@ -8385,6 +8385,15 @@
    "country": "USD",
    "date": "2027-01-01T08:00:00-05:00",
    "impact": "Holiday",
+   "forecast": "",
+   "previous": "",
+   "actual": ""
+  },
+  {
+   "title": "President Trump Speaks",
+   "country": "USD",
+   "date": "2027-01-02T09:00:00-05:00",
+   "impact": "Medium",
    "forecast": "",
    "previous": "",
    "actual": ""
